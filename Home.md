@@ -1,1 +1,1 @@
-1. [An Overview of Gali Application]()
+1. [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/An-Overview-of-Gali-Application)
