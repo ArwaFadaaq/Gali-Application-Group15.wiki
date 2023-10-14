@@ -29,4 +29,4 @@ To send a complaint, do the following:
 
 When a complaint is responded to, you receive a notification.
 
-# Example
+## Example
