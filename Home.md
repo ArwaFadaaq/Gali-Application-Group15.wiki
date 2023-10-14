@@ -1,1 +1,5 @@
 1. [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/An-Overview-of-Gali-Application)
+2. [How to Create Account]()
+3. [How to Log-in]()
+4. [How to Upload File]()
+5. [How to Order Services]()
