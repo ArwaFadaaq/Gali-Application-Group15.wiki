@@ -1,4 +1,3 @@
-# Send Complaint Form
 ## Summary
 This task allows users to send a complaint when they have problems with someone.
 
