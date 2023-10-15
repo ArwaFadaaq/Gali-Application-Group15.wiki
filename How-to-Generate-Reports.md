@@ -1,4 +1,3 @@
-# Generate repoets
 ## Summary
 
 This task allows volunteer users to generate reports on their achievement digitally. The report can be used to evaluate the performance of volunteers, the impact of the performance of the Ghali application, etc
