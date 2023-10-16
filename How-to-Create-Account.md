@@ -20,7 +20,7 @@ On the account creation page, you will be asked to provide certain information t
 * Phone number: The phone numbers must consist a total of 10 digits. This includes the country code (+966).
 * You’ll be asked to provide additional details if you are a student with disability such as specialization and type of disability.
 
-4.Submit the Account Creation Form
+4. Submit the Account Creation Form
 After filling in all the required information and completing any necessary verification steps, click on the "Create Account" button to submit your account creation form.
 
 5. Verify Your Email to ensure that the provided email address belongs to you. Check your email inbox for a verification email from the platform. Open the email and you will find your user name and password.
