@@ -31,4 +31,5 @@ After filling in all the required information and completing any necessary verif
 Once you have completed the account creation process and verified your account , you can proceed to log in with your username and password. For more information about Log-in.
 
 ## Result
+Your account has been created successfully and you can now benefit from the rest of Gali center's services.
 ##  Example
