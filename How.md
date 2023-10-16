@@ -5,24 +5,19 @@
 
 # steps 
 You have two ways to obtain the certificate:
-1. Receive the certificate manually
+* **Receive the certificate manually**
 
-If you want to obtain the certificate manually 
-* Click on Manual
-* Click on send
+1.  If you want to obtain the certificate manually:
+1.  Click on Manual
+1.  Click on send
+1.  Select the available day from the list
+1.  Click on Send to complete your request
 
-1. Select the available day from the list
-2. Click on Send to complete your request
-***
+* **Receiving the electronic certificate**
 
-
-
-2. Receiving the electronic certificate
-
-If you want to obtain the certificate electronic 
-* Click on email 
-* Click on send
-
-1. write your email
-2. Click on Send to complete your request
+1. If you want to obtain the certificate electronic 
+1.   Click on email 
+1.  Click on send
+1.  write your email
+1. Click on Send to complete your request
 
