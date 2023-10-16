@@ -5,7 +5,7 @@ The create account task allows individuals to sign up and create an account on a
 * keep your account credentials secure and to follow any additional instructions or security measures provided by the platform to protect your account from unauthorized access.
 * Make sure that all your personal information is real.
 ## Steps
-To create an account you need to follow these steps:
+_**To create an account you need to follow these steps:**_
 
 1. Click on the Create Account page on the website or application. 
 
