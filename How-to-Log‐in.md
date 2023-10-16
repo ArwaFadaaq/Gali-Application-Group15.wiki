@@ -17,4 +17,5 @@ _**To log-in you need to follow these steps:**_
 5. Logout: After completing your tasks or when you want to end your session.
 
 ## Result
+By providing the correct username and associated password, you can log in to your account and access the features and resources available to you.
 ##  Example
