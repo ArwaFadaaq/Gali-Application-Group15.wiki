@@ -2,7 +2,7 @@
 The log-in task is designed to authenticate and authorize users to access the application or the website. The login page grants access if the provided information is correct.
 ## Prerequisites
 *An existing account.
-*Password associated with your account. 
+*Password associated with your account.
 * Registered username provided during the account creation. 
 ## Steps
 _**To log-in you need to follow these steps:**_
