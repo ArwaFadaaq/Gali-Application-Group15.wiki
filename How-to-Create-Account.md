@@ -2,6 +2,8 @@
 
 The create account task allows individuals to sign up and create an account on a website or platform. It typically includes a form or set of fields where users can enter their personal information.
 ## Prerequisites
+* keep your account credentials secure and to follow any additional instructions or security measures provided by the platform to protect your account from unauthorized access.
+* Make sure that all your personal information is real.
 ## Steps
 To create an account you need to follow these steps:
 
