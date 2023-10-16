@@ -2,7 +2,7 @@
 The log-in task is designed to authenticate and authorize users to access the application or the website. The login page grants access if the provided information is correct.
 ## Prerequisites
 ## Steps
-### To log-in you need to follow these steps:
+To log-in you need to follow these steps:****
 1. Click on the Log-in page on the website or application. 
 
 2. Enter your username.
