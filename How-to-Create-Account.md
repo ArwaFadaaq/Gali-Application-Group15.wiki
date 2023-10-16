@@ -7,11 +7,9 @@ The create account task allows individuals to sign up and create an account on a
 ## Steps
 To create an account you need to follow these steps:
 
-1. Locate the Create Account Link On the website or application. 
+1. Click on the Create Account page On the website or application. 
 
-2. Click on this link to begin the account creation process.
-
-3. Provide Required Information
+2. Required Information
 On the account creation page. This may include details such as:
 * Your name : make sure it is your real name not a nickname.
 *  Username: Choose a unique username that you will use to log in to your account.
@@ -21,12 +19,12 @@ On the account creation page. This may include details such as:
 * Phone number: The phone numbers must consist a total of 10 digits. This includes the country code (+966).
 * You’ll be asked to provide additional details if you are a student with disability such as specialization and type of disability.
 
-4. Submit the Account Creation Form
+3. Submit the Account Creation Form
 After filling in all the required information click on the "Create Account" button to submit your account creation form.
 
-5. Verify Your Email to ensure that the provided email address belongs to you. Open the email inbox and you will find your user name and password.
+4. Verify Your Email to ensure that the provided email address belongs to you. Open the email inbox and you will find your user name and password.
 
-6. Log-in to Your New Account
+5. Log-in to Your New Account
 Once you have completed the account creation process and verified your account. For more information about Log-in.
 
 ## Result
