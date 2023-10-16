@@ -7,7 +7,7 @@ The create account task allows individuals to sign up and create an account on a
 ## Steps
 To create an account you need to follow these steps:
 
-1. Click on the Create Account page On the website or application. 
+1. Click on the Create Account page on the website or application. 
 
 2. Required Information
 On the account creation page. This may include details such as:
