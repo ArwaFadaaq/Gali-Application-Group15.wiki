@@ -4,8 +4,10 @@ The task of receiving, in a general sense, refers to the act of accepting or tak
 # Prerequisites
 * The user must log in to the Gali application.
 # steps 
+
 You have two ways to obtain the certificate:
-* **Receive the certificate manually**
+
+1. Select how you want to send the complaint:
   *   If you want to obtain the certificate manually:
 1.  Click on Manual
 1.  Click on send
