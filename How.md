@@ -2,7 +2,7 @@
 
 The task of receiving, in a general sense, refers to the act of accepting or taking possession of something that is being delivered or presented.
 # Prerequisites
-
+* The user must log in to the Gali application.
 # steps 
 You have two ways to obtain the certificate:
 * **Receive the certificate manually**
