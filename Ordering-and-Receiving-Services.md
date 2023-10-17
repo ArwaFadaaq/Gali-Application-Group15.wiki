@@ -8,7 +8,7 @@ This task allows students to order services from volunteers and enables voluntee
 
 1. Select the **Order Services** task.  
 2. Fill in the required :
-    * Enter the **Service name**.
+    * Write the **Service name**.
     * Write a description of the service you want in the **Describe order** field
     * Choose **Time to execute** - click on the arrow to show the list of times, then select the desired time.
     * Choose **Day & Date** - click on the arrow to show the calendar, then select the desired date.
@@ -36,3 +36,4 @@ This task allows students to order services from volunteers and enables voluntee
    * If the type of service is not delivery, the application calculates hours of volunteer for you.
 ## Result
 ##  Example
+In this video we will explain how to order services for students and respond to requests for volunteers
