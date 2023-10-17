@@ -4,7 +4,7 @@
 ## Steps
 If you want to upload a file, do the following :
 1. Select the **Upload File** task.
-2. Fill in 
+2. Fill in the required :
     * Enter the **Course Name**.
     * Enter the **Department Name**.
     * Enter the **Instructor Name**.
