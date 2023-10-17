@@ -1,6 +1,9 @@
 # sammry 
 
 
+
+* The user must log in to the Gali application
+
 # Steps
 
 If you want to **announce for a training cource**, do the following:
