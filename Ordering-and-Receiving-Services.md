@@ -1,4 +1,5 @@
 ##  Summary
+This task allows students to order services from volunteers and enables volunteers to respond to requests, making it easier for users to get the services they need.
 ## Prerequisites
 * The user must log in to the Gali application
 ## Steps
