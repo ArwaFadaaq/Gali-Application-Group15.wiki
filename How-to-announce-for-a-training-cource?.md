@@ -1,6 +1,6 @@
 # sammry 
 
-
+# Prerequisites
 
 * The user must log in to the Gali application
 
