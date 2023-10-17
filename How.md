@@ -10,11 +10,10 @@ You have two ways to obtain the certificate:
 1. Select how you want to send the complaint:
 * Click on Manually or Electronically as appropriate.
 
-
-1.  Click on Manual
-1.  Click on send
-1.  Select the available day from the list
-1.  Click on Send to complete your request
+1. If you click on Manually:
+   *   Click on send
+*    Select the available day from the list
+*    Click on Send to complete your request
 
 * **Receiving the electronic certificate**:
 1.   Click on email 
