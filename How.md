@@ -15,11 +15,11 @@ You have two ways to obtain the certificate:
    *    Select the available day from the list
    *    Click on Send to complete your request
 
-* **Receiving the electronic certificate**:
-1.   Click on email 
-1.  Click on send
-1.  write your email
-1. Click on Send to complete your request
+1. If you click on Electronically:
+
+  * Click on send
+  *   write your email
+  *   Click on Send to complete your request
 
  ###  result
    *  Your appointment has been booked successfully
