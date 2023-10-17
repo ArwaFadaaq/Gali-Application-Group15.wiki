@@ -17,7 +17,6 @@ You have two ways to obtain the certificate:
 1. Select the available day from the list. 
 1. Click on Send to complete your request 
 
- **Receiving the electronic certificate **
 
    *    If you want to obtain the certificate electronic : 
 1.  Click on email 
