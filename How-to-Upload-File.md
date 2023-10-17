@@ -10,7 +10,7 @@ If you want to upload a file, do the following :
     * Enter the **Department Name**.
     * Enter the **Instructor Name**.
     * Write a short description of the file's contents in the **Short description** field.
-3. Click on **Send** to send the file.
+3. Click on **Send** button to send the file.
 
 ## Result
  * If the file is accepted, it is displayed on the screen. 
