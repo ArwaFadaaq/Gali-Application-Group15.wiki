@@ -7,7 +7,7 @@ The task of receiving, in a general sense, refers to the act of accepting or tak
 
 You have two ways to obtain the certificate:
 
-1. Select how you want to send the complaint:
+1. Select how you want to Receiving the certificate:
    *   Click on Manually or Electronically as appropriate.
 
 1. If you click on **Manually**:
