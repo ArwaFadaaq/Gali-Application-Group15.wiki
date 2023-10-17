@@ -19,3 +19,6 @@ You have two ways to obtain the certificate:
 1.  write your email
 1. Click on Send to complete your request
 
+ ###  result
+   *  Your appointment has been booked successfully
+   *  Wait for the certificate to arrive in your email
