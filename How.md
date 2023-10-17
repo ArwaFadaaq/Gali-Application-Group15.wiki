@@ -17,7 +17,7 @@ You have two ways to obtain the certificate:
 
  **Receiving the electronic certificate **
 
-  *   If you want to obtain the certificate electronic : 
+   *    If you want to obtain the certificate electronic : 
 1.  Click on email 
 1.  Click on send 
 1.  write your email 
