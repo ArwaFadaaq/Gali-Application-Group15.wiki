@@ -7,14 +7,14 @@ The task of receiving, in a general sense, refers to the act of accepting or tak
 
 You have two ways to obtain the certificate:
 
-**Receiving the manual certificate**
+* **Receiving the manual certificate**:
 
 1.  Click on Manual
 1.  Click on send
 1.  Select the available day from the list
 1.  Click on Send to complete your request
 
-* **Receiving the electronic certificate**
+* **Receiving the electronic certificate**:
 1.   Click on email 
 1.  Click on send
 1.  write your email
