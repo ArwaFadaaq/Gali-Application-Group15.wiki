@@ -7,7 +7,9 @@ The task of receiving, in a general sense, refers to the act of accepting or tak
 
 You have two ways to obtain the certificate:
 
-***Receive the certificate manually **
+*** Receive the certificate manually **
+
+
 
    *    If you want to obtain the certificate manually:
  1. Click on Manual 
