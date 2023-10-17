@@ -8,18 +8,18 @@ The task of receiving, in a general sense, refers to the act of accepting or tak
 You have two ways to obtain the certificate:
 
 1. Select how you want to send the complaint:
-* Click on Manually or Electronically as appropriate.
+   *   Click on Manually or Electronically as appropriate.
 
 1. If you click on **Manually**:
    *    Click on send
    *    Select the available day from the list
    *    Click on Send to complete your request
 
-1. If you click on Electronically:
+1. If you click on **Electronically**:
 
-  * Click on send
-  *   write your email
-  *   Click on Send to complete your request
+    *   Click on send
+   *    write your email
+   *    Click on Send to complete your request
 
  ###  result
    *  Your appointment has been booked successfully
