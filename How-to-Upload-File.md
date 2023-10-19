@@ -1,6 +1,5 @@
 ##  Summary
-This task provides a simple process for users to upload files using the Gali application
-## Prerequisites
+This task provides users with a simple process to upload files on Ghali application## Prerequisites
 * The user must log in to the Gali application
 ## Steps
 If you want to upload a file, do the following :
