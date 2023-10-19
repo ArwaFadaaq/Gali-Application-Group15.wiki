@@ -5,4 +5,4 @@
 5. [How to announce for a training course](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/5.How-to-announce-for-a-training-course)
 6. [How to Generate Reports](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/6.How-to-Generate-Reports)
 7. [How to Receive a certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/7.How-to-Receive-a-certificate)
-5. [Ordering and Receiving Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Ordering-and-Receiving-Services)
+8. [Ordering and Receiving Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/8.Ordering-and-Receiving-Services)
