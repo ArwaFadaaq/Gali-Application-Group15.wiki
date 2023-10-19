@@ -1,5 +1,5 @@
 ## Table of Content
-| Page title | Page number |
+| Title | Page number |
 | :---: | :---: |
 | [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/1.An-Overview-of-Gali-Application) | 2 |
 | [How to Create Account](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/2.How-to-Create-Account) | 3 |
