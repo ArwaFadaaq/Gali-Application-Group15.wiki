@@ -1,20 +1,21 @@
 ## Summary
 
-This task allows volunteer users to generate reports on their achievement digitally. The report can be used to evaluate the performance of volunteers, the impact of the performance of the Ghali application, etc
+This task allows volunteer users to generate reports on their volunteer work. The report can be used to evaluate the performance of volunteers.
+
 ## Prerequisites
-* The user must log in to the Ghali application
-* The user must be a volunteer at the Ghali Center
+* The user must log in to the Ghali application.
+* The user must be a volunteer at the Ghali Center.
 
 ## Steps
-To create a report do the following:
+To generate a report, do the following:
 1. Select the **Generate repoets** task.
 2. Fill in the required :
-    * write your name.
-    * Write the type of service you volunteered for.
-    * Write your volunteer hours in numbers.
-    * Write your volunteer point.
-    * Choose the work date - click on the arrow to show the calendar, then choose the date.
-3. Click on **Send** to send the report.
+    * write your name in **Student name** field.
+    * Write the type of service you volunteered for in **Service type** field.
+    * Write your volunteer hours in **Volunteer hours** field.
+    * Write your volunteer point in **Volunteer point **.
+    * Select the **date of work** - click on the arrow to show the calendar, then select the date.
+3. Click on **Send** button.
 
 ## Results
 
