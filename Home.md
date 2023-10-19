@@ -3,4 +3,5 @@
 3. [How to Log-in](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/3.How-to-Log%E2%80%90in)
 4. [How to Upload File](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/4.How-to-Upload-File)
 5. [How to announce for a training course](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/5.How-to-announce-for-a-training-course)
+6. [How to Generate Reports](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/6.How-to-Generate-Reports)
 5. [Ordering and Receiving Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Ordering-and-Receiving-Services)
