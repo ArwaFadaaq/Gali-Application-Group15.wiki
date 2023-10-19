@@ -6,3 +6,4 @@
 6. [How to Generate Reports](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/6.How-to-Generate-Reports)
 7. [How to Receive a certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/7.How-to-Receive-a-certificate)
 8. [Ordering and Receiving Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/8.Ordering-and-Receiving-Services)
+9. [How to Send Complaints Form](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/9.How-to-Send-Complaints-Form)
