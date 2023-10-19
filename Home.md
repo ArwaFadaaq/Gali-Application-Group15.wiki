@@ -1,4 +1,4 @@
-# Table of Content
+## Table of Content
 
 1. [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/1.An-Overview-of-Gali-Application) 
 
