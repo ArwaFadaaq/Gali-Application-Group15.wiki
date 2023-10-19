@@ -1,12 +1,12 @@
-# How to Create Account
+## How to Create Account
 This task allows individuals (students/volunteers) to create an account in the Ghali application. The account contains the user’s basic information. This allows the user to log into the application and use its tasks.
-# Prerequisites
+## Prerequisites
   * The user must be a university student.
   * The information that the student/volunteer writes must be real.
 
-# Steps
+## Steps
 Do the following to create an account :
-## For students with disabilities 
+### For students with disabilities 
 
   1. Write the Gali center identity in the **Gali center identity** field.
   2. Click on **Check**.
@@ -32,7 +32,7 @@ Do the following to create an account :
 
    3. Click on **Creat an account**. 
         
-## For volunteers
+### For volunteers
    1. write the required information:
        * Write your name in the **Volunteer name** field.
      
@@ -48,12 +48,12 @@ Do the following to create an account :
 
    2. Click on **Creat an account**.  
 
-# Result
+## Result
 
 * An account is created in the Ghali application. 
 * After creating the account, you receive the username and password in the email.
 
      
-# Example
+## Example
 
    
