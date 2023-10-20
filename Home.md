@@ -16,7 +16,7 @@
 
 [Ordering and Receiving Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/8.Ordering-and-Receiving-Services) .........................................................9
 
-[How to Send Complaints Form](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/9.How-to-Send-Complaints-Form) ..........................................................10 
+[How to Send Complaints](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/9.How-to-Send-Complaints) ......................................................................10 
 
 [Reference](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Reference) ....................................................................................................11
 
