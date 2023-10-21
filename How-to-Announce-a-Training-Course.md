@@ -3,7 +3,7 @@ This task provides users with a simple process for announcing training courses.
 
 ## Prerequisites
 
-The user must log in to the Gali application.
+You must log in to the Gali application.
 
 ## Steps
 
