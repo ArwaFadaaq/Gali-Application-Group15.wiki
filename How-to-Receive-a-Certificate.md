@@ -30,6 +30,8 @@ To receive the certificate, do the following :
        **3.** Write your email in the **Email** field.
 
        **4.** Click on the **Send** button.
+
+#
  
  _**🎥This is a tutorial video on how to receive the certificate.**_
  
@@ -41,8 +43,8 @@ To receive the certificate, do the following :
 </div>
 
 ## Result
-* If you select to receive the certificate manually, you receive the certificate manually.
-* If you select to receive the certificate by email, you receive the certificate by email.
+* If you select to receive the certificate manually, wait for the appointment you selected to receive the certificate.
+* If you select to receive the certificate by email, you receive the certificate in your emaill.
 
 ## Example
 
