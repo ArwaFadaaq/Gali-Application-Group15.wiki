@@ -2,7 +2,7 @@
 This task allows the user with an account in the Gali application to log in and use its tasks.
 
 ## Prerequisites
-* You must have an account in the Gali application. If you do not have one, [click here](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/2.How-to-Create--an-Account) to learn how to create an account.
+* You must have an account in the Gali application. If you do not have one, [click here](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Create--an-Account) to learn how to create an account.
 * The password is associated with the username.
 
 ## Steps
