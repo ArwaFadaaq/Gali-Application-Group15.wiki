@@ -15,7 +15,7 @@ To upload a file on the Gali application, do the following :
 
     * Write your department name in the **Department name** field.
 
-    * Write your instructor name in the **Instructor name** field.
+    * Write your instructor name in the **instructor name** field.
 
     * Write a short description of the file's contents in the **Short description** field.
 
