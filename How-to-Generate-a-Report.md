@@ -25,6 +25,8 @@ To generate a report, do the following :
 
 3. Click on the **Send** button to send the report.
 
+#
+
 _**🎥 This is a tutorial video on how to generate a report.**_
 
 <div align="middle">
