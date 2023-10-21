@@ -2,8 +2,8 @@
 
 This task allows volunteer users to receive a certificate. After they volunteer, they receive a notification and can get the certificate.
 ## Prerequisites
-* The user must log in to the Gali application.
-* The user must be a volunteer at the Gali Center.
+* You must log in to the Gali application.
+* You must be a volunteer at the Gali Center.
 
 ## Steps 
 To receive the certificate, do the following :  
