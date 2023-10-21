@@ -1,10 +1,26 @@
-# Summary
-Gali, the mobile app, is a wonderful support system for students with disabilities. It's designed to make their academic journey simple and more manageable by providing easy-to-use tools. Additionally, Gali offers a friendly and supportive community that connects students with caring volunteers who serve as mentors and allies. As a way of showing gratitude for their dedication, volunteers receive certificates.  
+## What is Gali Applicatin
+Gali is a mobile application that provides services to students with disabilities to make their academic lives easier.
+  It also allows volunteers to help students and benefit from the application’s features
+
+It contains the following tasks :
+
+* Upload a file.
+* Announcement of training-course.
+* Order a service and respond to it
+* Send a complaint
+* Generate a report
+* Receive a certificate
+
+## Essential Concepts
+
+* **person with a disability**  is someone who has a physical or mental problem that makes it hard for them to do things that most people can do easily. This could include things like walking, seeing, learning, hearing, speaking, or breathing.
+
+* **Volunteering** is unpaid work that individuals or groups do by spending their time, effort, and resources. They do it because they feel socially responsible and want to help others.
 
 # Error messages
 |Messages | Description |
 |:---:|---|
-|"Identity is invalid"  |This message appears to you when you enter an invalid Gali Center ID. You should enter a valid one. 
+|"Identity is invalid"  |A message appears to you when you enter an invalid Gali Center ID. You should enter a valid one. 
 |"Information is not present in database" |This message appears when you enter an incorrect password or username. You should enter the ones you choose before.
 
 
