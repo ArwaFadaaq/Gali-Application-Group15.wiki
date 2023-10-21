@@ -17,6 +17,8 @@ It contains the following tasks :
 
 * **Volunteering** is unpaid work that individuals or groups do by spending their time, effort, and resources. They do it because they feel socially responsible and want to help others.
 
+## Glossary
+
 # Error messages
 |Messages | Description |
 |:---:|---|
