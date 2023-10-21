@@ -2,7 +2,7 @@
 This task gives users a simple process to upload files on the Gali application.
 
 ## Prerequisites
-The user must log in to the Gali application.
+You must log in to the Gali application.
 
 ## Steps
 To upload a file on the Gali application, do the following :  
