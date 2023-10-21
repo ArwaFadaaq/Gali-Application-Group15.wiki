@@ -77,7 +77,7 @@ To create an account, do the following :
 
 ## Result
 
-* An account is created in the Gali application. 
+* An account is created in the Gali application. After that, if you would like to know how to log in, [click here]().
 * You receive the username and password in the email.
 
      
