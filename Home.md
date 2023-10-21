@@ -8,9 +8,9 @@
 
 [How to Upload a File](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/4.How-to-Upload-a-File) ................................................................................5
 
-[How to Announce a Training Course](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/5.How-to-Announce-a-Training-Course) ..................................................6
+[How to Announce a Training Course](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/5.How-to-Announce-a-Training-Course) .................................................6
  
-[How to Generate Reports](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/6.How-to-Generate-Reports) .......................................................................7
+[How to Generate a Report](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/6.How-to-Generate-a-Report) .....................................................................7
 
 [How to Receive a certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/7.How-to-Receive-a-certificate) ..................................................................8
 
