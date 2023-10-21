@@ -35,6 +35,7 @@ To upload a file on the Gali application, do the following :
 * If the file is rejected, you receive a rejection message.
 
 ## Example
+
 _**This is an example of uploading a file.**_ 
 <img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/12.png" width="90%"/>  
 
