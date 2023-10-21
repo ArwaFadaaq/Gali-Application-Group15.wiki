@@ -20,4 +20,6 @@ _**Below are some features of the Gali application.**_
 </a>
 </div>
 
+
+
 Page 2
