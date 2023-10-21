@@ -27,7 +27,7 @@ To receive the certificate, do the following :
 
        **2.** Click on the **Send** button.
 
-       **3.** Write your email in the **email** field.
+       **3.** Write your email in the **Email** field.
 
        **4.** Click on the **Send** button.
  
