@@ -1,9 +1,9 @@
 ## Table of Content
 
-***
+
 
 [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/An-Overview-of-Gali-Application) ..........................................................2
-  
+
 [How to Create an Account](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Create--an-Account) .....................................................................3
 
 [How to Log-in](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Log%E2%80%90in) .............................................................................................4
