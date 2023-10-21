@@ -13,7 +13,7 @@ It contains the following tasks :
 
 ## Essential Concepts
 
-* **person with a disability**  is someone who has a physical or mental problem that makes it hard for them to do things that most people can do easily. This could include things like walking, seeing, learning, hearing, speaking, or breathing.
+* **person with a disability**  is someone who has a physical or mental problem that makes it hard for them to do things that most people can do easily. This could include things like walking, seeing, learning, hearing or speaking.
 
 * **Volunteering** is unpaid work that individuals or groups do by spending their time, effort, and resources. They do it because they feel socially responsible and want to help others.
 
