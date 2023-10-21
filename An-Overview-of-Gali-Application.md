@@ -13,6 +13,7 @@ _**Below are some features of the Gali application.**_
 
 
 ## Example
+🎥 Watch this video to take a look at the Gali application.
 
 <div align="middle">
 
