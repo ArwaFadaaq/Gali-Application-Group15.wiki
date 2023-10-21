@@ -18,7 +18,6 @@ To log in to the Gali application, do the following:
 
 3. Click on the **Log-in** button.
 
-#
 
 _**🎥 This is a tutorial video on how to log in**_
 
