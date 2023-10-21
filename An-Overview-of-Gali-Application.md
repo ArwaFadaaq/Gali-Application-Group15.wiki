@@ -1,3 +1,4 @@
+
 ## Summary
 
 Gali is a mobile application for students with disabilities that provides services that make it easier for them to manage their academic lives and reduce their challenges. It also allows volunteers to help students and obtain voluntary certificates.  
@@ -22,5 +23,7 @@ _**🎥 Watch this video to take a look at the Gali application.**_
 </div>
 
 
+
+***
 
 Page 2
