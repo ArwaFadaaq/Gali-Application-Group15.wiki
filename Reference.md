@@ -4,7 +4,7 @@ Gali, the mobile app, is a wonderful support system for students with disabiliti
 # Error messages
 |Messages | Description |
 |---|---|
-|"Identity is invalid"  |
+|"Identity is invalid"  |A message appears to the user when entering an invalid Ghali Center ID.
 |"Information is not present in database" |
 
 
