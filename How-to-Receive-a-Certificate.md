@@ -31,7 +31,6 @@ To receive the certificate, do the following :
 
        **4.** Click on the **Send** button.
 
-#
  
  _**🎥This is a tutorial video on how to receive the certificate.**_
  
