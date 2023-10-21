@@ -3,18 +3,18 @@ Gali, the mobile app, is a wonderful support system for students with disabiliti
 
 # Error messages
 |Messages | Description |
-|---|---|
-|"Identity is invalid"  |A message appears to you when you enter an invalid Ghali Center ID. You should enter a valid one. 
-|"Information is not present in database" |A message appears to you when you enter an incorrect password or username. You should enter the ones you chose before.
+|:---:|---|
+|"Identity is invalid"  |A message appears to you when you enter an invalid Gali Center ID. You should enter a valid one. 
+|"Information is not present in database" |This message appears when you enter an incorrect password or username. You should enter the ones you choose before.
 
 
 # Interface elements
 | Icon | Description |
-|---|---|
-|         <img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Send%20button.jpg" width="100" height="50"> | A button indicates sending at touch.
-|<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Text%20field.jpg" width="300" height="50">| A text fields allow users to enter text. It can allow either a single line or multiple lines of text.
-|<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Dropdown%20list.jpg" width="300" height="50">| A dropdown lists allow users to select one item at a time.
+|:---:|---|
+|         <img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Send%20button.jpg" width="150" height="50"> | A button indicates sending at touch.
+|<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Text%20field.jpg" width="150" height="50">| A text fields allow users to enter text. It can allow either a single line or multiple lines of text.
+|<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Dropdown%20list.jpg" width="150" height="50">| A dropdown list allows users to select one item at a time.
 
-11
+Page 11
 
 
