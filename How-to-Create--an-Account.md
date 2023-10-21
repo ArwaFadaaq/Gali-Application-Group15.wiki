@@ -1,5 +1,5 @@
 ## Summary
-This task allows individuals (students/volunteers) to create an account in the Gali application. The account contains the user's basic information and allows users to log in and use the application's features.
+This task allows individuals (students/volunteers) to create an account in the Gali application. The account contains the user's basic information and enables users to log in and use the application's features.
 ## Prerequisites
   * You must be a university student.
   * The information you write must be real.
