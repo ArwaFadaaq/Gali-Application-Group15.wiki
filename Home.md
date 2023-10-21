@@ -14,7 +14,7 @@
  
 [How to Generate a Report](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Generate-a-Report) .....................................................................7
 
-[How to Receive a Certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Receive-a-Certificate) ..................................................................8
+[How to Receive a Certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Receive-a-Certificate) .................................................................8
 
 [How to Order or Respond to Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Order-or-Respond-to-Services) ..............................................9
 
