@@ -51,7 +51,7 @@ To create an account, do the following :
 
 1. Fill in the required fields :
 
-    * Write your name in the **Volunteer name** field.
+    * Write your name in the **volunteer name** field.
      
     * Create a username and write it in the **Username** field.
 
