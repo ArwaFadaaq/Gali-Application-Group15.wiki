@@ -15,5 +15,6 @@ Gali, the mobile app, is a wonderful support system for students with disabiliti
 |<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Text%20field.jpg" width="300" height="50">| A text fields allow users to enter text. It can allow either a single line or multiple lines of text.
 |<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Dropdown%20list.jpg" width="300" height="50">| A dropdown lists allow users to select one item at a time.
 
+11
 
 
