@@ -19,5 +19,8 @@
 [How to Send Complaints](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/9.How-to-Send-Complaints) ......................................................................10 
 
 [Reference](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Reference) ....................................................................................................11
+<div align="middle">
 
 Page 1
+
+<div/>
