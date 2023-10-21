@@ -35,7 +35,8 @@ _**🎥 This is a tutorial video on how to generate a report.**_
 </div>
 
 ## Results
-The report was sent successfully. Now, if you want to learn how to receive the certificate, [click here](). 
+The report was sent successfully. Now, if you want to learn how to receive the certificate, [click here](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Receive-a-Certificate). 
+
 ## Examples
 
 _**This is an example of generating a report.**_
