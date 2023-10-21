@@ -24,6 +24,4 @@ _**🎥 Watch this video to take a look at the Gali application.**_
 
 
 
-***
-
 Page 2
