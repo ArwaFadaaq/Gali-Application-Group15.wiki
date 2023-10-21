@@ -3,8 +3,8 @@
 This task allows volunteer users to generate reports on their volunteer work. The report can be used to evaluate the performance of volunteers.
 
 ## Prerequisites
-* The user must log in to the Gali application.
-* The user must be a volunteer at the Gali Center.
+* You must log in to the Gali application.
+* You must be a volunteer at the Gali Center.
 
 ## Steps
 To generate a report, do the following : 
