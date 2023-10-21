@@ -46,7 +46,7 @@ _**Below is how to access the tasks of the Ghali application. The user must firs
 ## Error Messages
 |Messages | Description |
 |:---:|---|
-|"Identity is invalid"  |A message appears to you when you write an invalid Gali Center ID. You should enter a valid one.|
+|"Identity is invalid"  |A message appears to you when you write an invalid Gali center identity. You should enter a valid one.|
 |"Information is not present in database" |This message appears when you write an incorrect password or username. You must write the ones you created when creating the account|
 
 
