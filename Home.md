@@ -14,7 +14,7 @@
 
 [How to Receive a certificate](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Receive-a-certificate) ..................................................................8
 
-[Ordering and Responding to Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Ordering-and-Responding-to-Services) ..............................................9
+[How to Order or Respond to Services](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Order-or-Respond-to-Services) ..............................................9
 
 [How to Send a Complaint](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Send-a-Complaint) ....................................................................10 
 
