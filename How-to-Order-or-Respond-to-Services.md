@@ -21,7 +21,7 @@ To order a service, do the following :
 
     * Select **Day & Date** - click on the arrow to show the calendar, then select the desired date.
 
-3. Click on **Send** to send the order.
+3. Click on the **Send** button to send the order.
 
 4. After sending the order, wait for the volunteer to respond. 
 
