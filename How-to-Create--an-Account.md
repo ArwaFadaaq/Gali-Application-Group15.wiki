@@ -37,6 +37,7 @@ To create an account, do the following :
 
         **2.** Click on the **Create account** button.
 
+#
 
 🎥  _**This is a tutorial video on how to create an account for students.**_
 
