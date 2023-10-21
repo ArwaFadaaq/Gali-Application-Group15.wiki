@@ -17,13 +17,13 @@ It contains the following tasks :
 
 * **Volunteering** is unpaid work that individuals or groups do by spending their time, effort, and resources. They do it because they feel socially responsible and want to help others.
 
-## Glossary
+## Access to Ghali Application Tasks
+_**Below is how to access the tasks of the Ghali application. The user must first create an account in the application and then log in to access the tasks and benefit from them.**_
 
-# Error messages
-|Messages | Description |
-|:---:|---|
-|"Identity is invalid"  |A message appears to you when you enter an invalid Gali Center ID. You should enter a valid one. 
-|"Information is not present in database" |This message appears when you enter an incorrect password or username. You should enter the ones you choose before.
+<div align="middle">
+
+<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/command.png" width="90%"/>  
+</div>
 
 
 # Interface elements
@@ -33,6 +33,13 @@ It contains the following tasks :
 |<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Text%20field.jpg" width="150" height="50">| A text fields allow users to enter text. It can allow either a single line or multiple lines of text.
 |<img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/Dropdown%20list.jpg" width="150" height="50">| A dropdown list allows users to select one item at a time.
 
+## Glossary
+
+# Error messages
+|Messages | Description |
+|:---:|---|
+|"Identity is invalid"  |A message appears to you when you enter an invalid Gali Center ID. You should enter a valid one. 
+|"Information is not present in database" |This message appears when you enter an incorrect password or username. You should enter the ones you choose before.
 Page 11
 
 
