@@ -5,7 +5,7 @@ Gali, the mobile app, is a wonderful support system for students with disabiliti
 |Messages | Description |
 |---|---|
 |"Identity is invalid"  |A message appears to you when you enter an invalid Ghali Center ID. You should enter a valid one. 
-|"Information is not present in database" ||A message appears to you when you enter an incorrect password or username. You should enter the ones you chose before.
+|"Information is not present in database" |A message appears to you when you enter an incorrect password or username. You should enter the ones you chose before.
 
 
 # Interface elements
