@@ -19,7 +19,7 @@ To generate a report, do the following :
 
    * Write your volunteer hours in the **Volunteer Hours** field.
 
-   * Write your volunteer points in the **Volunteer Point**.
+   * Write your volunteer points in the **Volunteer Point** field.
 
    * Select the **Date of Work** - click on the arrow to show the calendar, then select the date.
 
