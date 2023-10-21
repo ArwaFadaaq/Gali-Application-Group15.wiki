@@ -21,6 +21,8 @@ To announce a training course, do the following :
 
 3. Click on the **Send** button.
 
+#
+
  _**🎥 This is a tutorial video on how to announce a training course.**_
 
 <div align="middle">
