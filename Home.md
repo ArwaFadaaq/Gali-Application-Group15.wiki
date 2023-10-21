@@ -1,5 +1,7 @@
 ## Table of Content
 
+***
+
 [An Overview of Gali Application](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/An-Overview-of-Gali-Application) ..........................................................2
   
 [How to Create an Account](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Create--an-Account) .....................................................................3
@@ -19,6 +21,8 @@
 [How to Send a Complaint](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/How-to-Send-a-Complaint) ....................................................................10 
 
 [Reference](https://github.com/ArwaFadaaq/Gali-Application-Group15/wiki/Reference) ....................................................................................................11
+
+***
 
 Page 1
 
