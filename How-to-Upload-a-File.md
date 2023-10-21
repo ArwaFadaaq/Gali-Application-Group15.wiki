@@ -21,6 +21,8 @@ To upload a file on the Gali application, do the following :
 
 3. Click on the **Send** button to send the file.
 
+#
+
  _**🎥 This is a tutorial video on how to upload a file.**_
 
 <div align="middle">
