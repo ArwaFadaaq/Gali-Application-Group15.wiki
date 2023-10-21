@@ -35,6 +35,7 @@ To announce a training course, do the following :
 * The Gali application sends notifications about the training course to users.
 
 ## Example
+
 _**This is an example of announcing a training course.**_
 <img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/13.png" width="90%"/>  
 
