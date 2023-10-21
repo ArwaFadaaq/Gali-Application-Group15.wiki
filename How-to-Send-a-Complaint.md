@@ -2,7 +2,7 @@
 This task allows student users to send a complaint when they have problems with someone.
 
 ## Prerequisites
-The user must log in to the Gali application.
+You must log in to the Gali application.
 
 ## Steps
 To send a complaint, do the following:  
