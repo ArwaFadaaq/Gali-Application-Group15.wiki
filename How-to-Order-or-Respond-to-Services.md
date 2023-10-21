@@ -29,6 +29,8 @@ _**This picture shows what you should do when the volunteer responds**_
 
 <img src="https://github.com/ArwaFadaaq/Gali-Application-Group15/blob/main/smartart2.png" width="90%"/> 
 
+Having an issue or complaint to report? [Click here]() to learn how to send a complaint
+
  _**🎥 This is a tutorial video on how to order a service.**_
 
 <div align="middle">
