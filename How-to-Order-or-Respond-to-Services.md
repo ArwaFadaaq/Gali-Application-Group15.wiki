@@ -3,7 +3,7 @@ This task allows students to order services from volunteers and enables voluntee
 
 ## Prerequisites
 
-The user must log in to the Gali application.
+You must log in to the Gali application.
 
 ## Steps
 ### For students
